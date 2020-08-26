@@ -9,9 +9,9 @@
     "test": "jest ./test",
     "lint": "eslint .",
     "format": "eslint . --fix",
-    "dev": "cross-env NODE_ENV=development webpack-dev-server --open",
-    "start": "npm run dev",
-    "build": "cross-env NODE_ENV=production webpack --progress --hide-modules"
+    "dev": "node init && cross-env NODE_ENV=development webpack-dev-server --open",
+    "start": "node init && npm run dev",
+    "build": "node init && cross-env NODE_ENV=production webpack --progress --hide-modules"
   },
   "browserslist": [
     "> 1%",

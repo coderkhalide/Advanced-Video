@@ -12,8 +12,8 @@
   ],
   "main": "index.js",
   "scripts": {
-    "dev": "cross-env NODE_ENV=development webpack-dev-server --config ./scripts --mode development",
-    "build": "cross-env NODE_ENV=production webpack --config ./scripts --mode production"
+    "dev": "node init && cross-env NODE_ENV=development webpack-dev-server --config ./scripts --mode development",
+    "build": "node init && cross-env NODE_ENV=production webpack --config ./scripts --mode production"
   },
   "dependencies": {
     "agora-rtc-sdk": "^2.8.0",
